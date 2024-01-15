@@ -1,4 +1,4 @@
-1. Login to OpenRouter account.
+1. Login to OpenRouter account (https://openrouter.ai/).
 2. Go to [https://openrouter.ai/keys](https://openrouter.ai/keys).
 3. Click on 'Create Key'.
 4. Name your key and add an optional credit limit (recommended).

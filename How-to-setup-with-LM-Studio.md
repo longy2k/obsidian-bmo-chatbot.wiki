@@ -8,4 +8,4 @@
 
 4. Go to Obsidian > BMO Chatbot > OpenAI REST API URL Connection > OPENAI REST API URL and insert the server url (e.g. `http://localhost:1234`). 
 
-System role prompt and max tokens is set to empty by default. You may need to add a system role prompt and a max tokens limit for some LM Studio models to work.
+NOTICE: System role prompt and max tokens is set to empty by default. You may need to add a system role prompt and a max tokens limit for some LM Studio models to work.

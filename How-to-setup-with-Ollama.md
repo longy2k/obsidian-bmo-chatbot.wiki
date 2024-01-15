@@ -1,5 +1,3 @@
-## Ollama Support
-
 CORS policy: 
 > Access to fetch at 'http://localhost:11434/api/tags' from origin 'app://obsidian.md' has been blocked by CORS policy:
 > Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested

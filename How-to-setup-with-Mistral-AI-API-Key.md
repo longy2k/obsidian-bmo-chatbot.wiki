@@ -2,4 +2,4 @@
 2. Go to Platform > API Keys (https://console.mistral.ai/user/api-keys/).
 3. Click on 'Generate a new key'.
 4. Copy API key.
-5. Go to Obsidian > BMO Chatbot > API Connections > Mistral AI and insert your mistral API key.
+5. Go to Obsidian > BMO Chatbot > API Connections > Mistral AI and insert your Mistral API key.

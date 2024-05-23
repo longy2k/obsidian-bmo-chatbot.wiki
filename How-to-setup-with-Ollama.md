@@ -21,7 +21,7 @@ For additional resources, check out: [How to Handle CORS Settings in OLLAMA: A C
 #### Option 2
 Another option is to set the server on a different port.
 
-1. Use `OLLAMA_ORIGINS=* OLLAMA_HOST=127.0.0.1:11435 ollama serve` or `OLLAMA_ORIGINS=app://obsidian.md* OLLAMA_HOST=127.0.0.1:11435 ollama serve`. This will allow you to run a separate server that will bypass the CORS policy within Obsidian.
+1. Open the terminal and run `OLLAMA_ORIGINS=* OLLAMA_HOST=127.0.0.1:11435 ollama serve` or `OLLAMA_ORIGINS=app://obsidian.md* OLLAMA_HOST=127.0.0.1:11435 ollama serve`. This will allow you to run a separate server that will bypass the CORS policy within Obsidian.
 2. Go to 'BMO Chatbot Settings > Ollama Connection > OLLAMA REST API URL' and insert Ollama's default url: `http://localhost:11435` into OLLAMA REST API URL under 'Ollama Connection'
 
 #### Option 3

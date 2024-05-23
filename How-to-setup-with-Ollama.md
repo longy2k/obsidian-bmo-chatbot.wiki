@@ -38,4 +38,5 @@ To unset, `launchctl unsetenv OLLAMA_ORIGINS`
 
 1. Go to https://ollama.com/library
 2. Install a model (e.g. `ollama run llama3`)
-3. In the "Model" dropdown, select any model that you downloaded with Ollama.
+3. Reload the model (It is located in 'General > Model')
+4. In the "Model" dropdown, select any model that you downloaded with Ollama.

@@ -8,3 +8,6 @@ Welcome to the obsidian-bmo-chatbot wiki!
 
 ## BMO Chatbot Commands
 - [Prompt Select Generate Command](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/Prompt---Select---Generate-Command)
+
+## Ollama Vision
+- [How to load images in Ollama Vision](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-load-images-to-Ollama-Vision)

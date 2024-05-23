@@ -14,25 +14,20 @@ For additional resources, check out: [How to Handle CORS Settings in OLLAMA: A C
 ### Configure CORS in Ollama on MacOS. There are several options:
 
 #### Option 1
-The easiest way is to open your terminal and run `OLLAMA_ORIGINS=app://obsidian.md* ollama serve`.
-
-Make sure you quit the Ollama application first.
-
-Go to BMO Chatbot Settings and insert Ollama's default url: `http://localhost:11434` into OLLAMA REST API URL under 'Ollama Connection'
+1. Quit the Ollama application from running in the background.
+2. Open your terminal and run `OLLAMA_ORIGINS=app://obsidian.md* ollama serve`
+3. Go to 'BMO Chatbot Settings > Ollama Connection > OLLAMA REST API URL' and insert Ollama's default url: `http://localhost:11434` into OLLAMA REST API URL under 'Ollama Connection'
 
 #### Option 2
 Another option is to set the server on a different port.
 
-Use `OLLAMA_ORIGINS=* OLLAMA_HOST=127.0.0.1:11435 ollama serve` or `OLLAMA_ORIGINS=app://obsidian.md* OLLAMA_HOST=127.0.0.1:11435 ollama serve`
-
-This will allow you to run a separate server that will bypass the CORS policy within Obsidian.
-
-Go to BMO Chatbot Settings and insert Ollama's default url: `http://localhost:11435` into OLLAMA REST API URL under 'Ollama Connection'.
+1. Use `OLLAMA_ORIGINS=* OLLAMA_HOST=127.0.0.1:11435 ollama serve` or `OLLAMA_ORIGINS=app://obsidian.md* OLLAMA_HOST=127.0.0.1:11435 ollama serve`. This will allow you to run a separate server that will bypass the CORS policy within Obsidian.
+2. Go to 'BMO Chatbot Settings > Ollama Connection > OLLAMA REST API URL' and insert Ollama's default url: `http://localhost:11435` into OLLAMA REST API URL under 'Ollama Connection'
 
 #### Option 3
-In terminal, `launchctl setenv OLLAMA_ORIGINS "app://obsidian.md*"`
-
-To unset, `launchctl unsetenv OLLAMA_ORIGINS`
+1. Open your terminal and run `launchctl setenv OLLAMA_ORIGINS "app://obsidian.md*"` (To unset, `launchctl unsetenv OLLAMA_ORIGINS`)
+2. Restart the Ollama application.
+3. Go to 'BMO Chatbot Settings > Ollama Connection > OLLAMA REST API URL' and insert Ollama's default url: `http://localhost:11434` into OLLAMA REST API URL under 'Ollama Connection'
 
 ### 3. Installing models
 

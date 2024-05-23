@@ -9,5 +9,8 @@ Welcome to the obsidian-bmo-chatbot wiki!
 ## BMO Chatbot Commands
 - [Prompt Select Generate Command](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/Prompt---Select---Generate-Command)
 
+## Tips and Tricks
+- [How to render reference links](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-render-reference-links-in-BMO-Chatbot)
+
 ## Ollama Vision
-- [How to load images in Ollama Vision](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-load-images-to-Ollama-Vision)
+- [How to load images using Ollama Vision](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-load-images-to-Ollama-Vision)

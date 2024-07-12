@@ -10,6 +10,9 @@ Welcome to the obsidian-bmo-chatbot wiki!
 - [BMO Generate](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/BMO-Generate)
 - [Prompt Select Generate Command](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/Prompt---Select---Generate-Command)
 
+## Profiles
+- [How to create and switch to a new profile](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-create-a-new-profile)
+
 ## Misc
 - [How to render reference links](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-render-reference-links-in-BMO-Chatbot)
 - [How to load images using Ollama Vision](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-load-images-to-Ollama-Vision)

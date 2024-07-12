@@ -6,11 +6,10 @@ Welcome to the obsidian-bmo-chatbot wiki!
 - [How to setup with Mistral AI](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-setup-with-Mistral-AI-API-Key)
 - [How to setup with OpenRouter](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-setup-with-Openrouter.ai)
 
-## BMO Chatbot Commands
+## Editor Commands
+- [BMO Generate](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/BMO-Generate)
 - [Prompt Select Generate Command](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/Prompt---Select---Generate-Command)
 
-## Tips and Tricks
+## Misc
 - [How to render reference links](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-render-reference-links-in-BMO-Chatbot)
-
-## Ollama Vision
 - [How to load images using Ollama Vision](https://github.com/longy2k/obsidian-bmo-chatbot/wiki/How-to-load-images-to-Ollama-Vision)
